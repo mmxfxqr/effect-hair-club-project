@@ -1,0 +1,28 @@
+# Files not needed in Docker build contexts
+.git/
+.gitignore
+.dockerignore
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/build/
+**/coverage/
+**/.vite/
+**/*.tsbuildinfo
+
+# Local configuration and secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/*.pem
+**/*.key
+
+# Logs, editor files, and operating system files
+**/*.log
+**/logs/
+**/*.local
+**/.vscode/
+**/.idea/
+**/.DS_Store
+**/Thumbs.db
+**/*.sw?
